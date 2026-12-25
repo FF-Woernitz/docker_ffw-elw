@@ -4,5 +4,6 @@ remote_username bridge_mzf
 remote_password verysecret
 remote_clientid bridge_mzf-ffw_iot
 try_private true
+bridge_protocol_version mqttv50
 
 topic # both 1 iot/ mzf/

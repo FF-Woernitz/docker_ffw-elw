@@ -13,3 +13,4 @@ topic readwrite mzf_can/#
 
 user tobsa
 topic readwrite #
+topic read $SYS/#
